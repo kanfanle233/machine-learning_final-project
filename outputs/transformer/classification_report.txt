@@ -1,0 +1,11 @@
+Model: outputs/transformer/final_model
+
+Classification Report:
+              precision    recall  f1-score   support
+
+Negative (0)       0.95      0.95      0.95      3093
+Positive (1)       0.95      0.95      0.95      3185
+
+    accuracy                           0.95      6278
+   macro avg       0.95      0.95      0.95      6278
+weighted avg       0.95      0.95      0.95      6278

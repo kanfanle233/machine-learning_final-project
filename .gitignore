@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Large local outputs and checkpoints
+transformer_continue.log
+outputs/transformer/final_model/
+outputs/transformer/final_model_backup/
+outputs/transformer/checkpoints/
+outputs_transformer_v2/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Raw or sensitive intermediate data
+outputs/data_quality/conflicting_label_samples.csv
+outputs/data_quality/top_duplicate_texts.csv
+
+# Virtual envs
+.venv/
+venv/
+env/

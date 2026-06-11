@@ -1,0 +1,11 @@
+Best Model: linear_svc
+
+Classification Report:
+              precision    recall  f1-score   support
+
+Negative (0)       0.90      0.91      0.91      3093
+Positive (1)       0.91      0.90      0.91      3185
+
+    accuracy                           0.91      6278
+   macro avg       0.91      0.91      0.91      6278
+weighted avg       0.91      0.91      0.91      6278

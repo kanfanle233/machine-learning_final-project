@@ -1,0 +1,21 @@
+{
+  "best_epoch": 1,
+  "best_val_f1": 0.8875096974398758,
+  "test_metrics": {
+    "accuracy": 0.8861102261866837,
+    "precision": 0.8821163366336634,
+    "recall": 0.8951334379905809,
+    "f1": 0.8885772167679601,
+    "mcc": 0.7722081548676597,
+    "kappa": 0.7721215147502148,
+    "log_loss": 0.2755776643753052
+  },
+  "hyperparameters": {
+    "max_len": 128,
+    "min_freq": 2,
+    "embed_dim": 128,
+    "hidden_dim": 128,
+    "batch_size": 256,
+    "epochs": 1
+  }
+}

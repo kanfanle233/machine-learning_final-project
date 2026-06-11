@@ -1,0 +1,95 @@
+{
+  "data_dir": "/Users/davidfang/PyCharmMiscProject/minicondapythonProject1/机器学习/202314109方昕哲机器学习大作业/shopping_comments",
+  "split_profiles": {
+    "train": {
+      "rows": 50219,
+      "label_counts": {
+        "0": 24892,
+        "1": 25327
+      },
+      "bad_labels": [],
+      "null_text": 1,
+      "empty_text_after_strip": 1,
+      "empty_text_after_cleaning": 3,
+      "exact_duplicate_rows": 20,
+      "duplicate_text_rows": 31,
+      "unique_texts": 50188,
+      "length_quantiles": {
+        "0.0": 0.0,
+        "0.01": 6.0,
+        "0.05": 11.0,
+        "0.5": 34.0,
+        "0.95": 183.0,
+        "0.99": 370.82,
+        "1.0": 2876.0
+      }
+    },
+    "dev": {
+      "rows": 6277,
+      "label_counts": {
+        "0": 3061,
+        "1": 3216
+      },
+      "bad_labels": [],
+      "null_text": 0,
+      "empty_text_after_strip": 0,
+      "empty_text_after_cleaning": 0,
+      "exact_duplicate_rows": 0,
+      "duplicate_text_rows": 1,
+      "unique_texts": 6276,
+      "length_quantiles": {
+        "0.0": 2.0,
+        "0.01": 6.0,
+        "0.05": 11.0,
+        "0.5": 35.0,
+        "0.95": 182.0,
+        "0.99": 389.24,
+        "1.0": 1328.0
+      }
+    },
+    "test": {
+      "rows": 6278,
+      "label_counts": {
+        "0": 3093,
+        "1": 3185
+      },
+      "bad_labels": [],
+      "null_text": 0,
+      "empty_text_after_strip": 0,
+      "empty_text_after_cleaning": 0,
+      "exact_duplicate_rows": 0,
+      "duplicate_text_rows": 0,
+      "unique_texts": 6278,
+      "length_quantiles": {
+        "0.0": 1.0,
+        "0.01": 6.77,
+        "0.05": 11.0,
+        "0.5": 34.0,
+        "0.95": 183.0,
+        "0.99": 370.23,
+        "1.0": 1131.0
+      }
+    }
+  },
+  "cross_split_overlap": [
+    {
+      "left": "train",
+      "right": "dev",
+      "overlap_unique_texts": 9,
+      "rate_vs_right_unique": 0.0014340344168260039
+    },
+    {
+      "left": "train",
+      "right": "test",
+      "overlap_unique_texts": 8,
+      "rate_vs_right_unique": 0.0012742911755336094
+    },
+    {
+      "left": "dev",
+      "right": "test",
+      "overlap_unique_texts": 1,
+      "rate_vs_right_unique": 0.00015928639694170118
+    }
+  ],
+  "conflicting_label_texts": 18
+}
